@@ -113,7 +113,7 @@ svg text{font-family:inherit;text-anchor:middle;fill:var(--ink)}
 .work{margin-top:44px;border-top:1px solid var(--line)}
 .work li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr) minmax(0,1fr);gap:32px;padding:28px 0;border-bottom:1px solid var(--line)}
 .work p{color:var(--soft)}
-.work b{font-size:22px;line-height:1.2;font-weight:800;letter-spacing:-.015em;color:var(--hot)}
+.work b{font-weight:400;color:light-dark(#17693f,#82d9a8)}
 .std{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 36px;margin-top:40px}
 .std dt{font-weight:800;font-size:20px}
 .sub+.std{margin-top:24px}
