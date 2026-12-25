@@ -25,7 +25,7 @@
 <header class="bar"><div class="in">
   <b>Utkarsh Choudhary</b>
   <nav aria-label="Sections">
-    <a href="#strengths">Strengths</a><a href="#approach">How I work</a><a href="#work">Work</a><a href="#career">Career</a><a href="#recognition">Recognition</a><a href="#person">Beyond work</a><a href="#contact">Contact</a>
+    <a href="#strengths">Strengths</a><a href="#approach">How I work</a><a href="#load">Load testing</a><a href="#work">Work</a><a href="#career">Career</a><a href="#recognition">Recognition</a><a href="#person">Beyond work</a><a href="#contact">Contact</a>
   </nav>
 </div></header>
 
@@ -87,8 +87,8 @@
 </section>
 
 <section class="band warm" id="approach"><div class="in">
-  <h2>How I work, in four pictures</h2>
-  <p class="lead">These are simplified illustrations of the ideas, not drawings of real internal systems.</p>
+  <h2>How I work, in two pictures</h2>
+  <p class="lead">These, and the load testing picture below, are simplified illustrations rather than drawings of real internal systems.</p>
 
   <figure class="dia">
     <h3>Agents do the repetitive work, and people keep the judgment</h3>
@@ -179,117 +179,93 @@
   </svg>
   </figure>
 
-  <figure class="dia">
-    <h3>High-volume systems are tested by pushing them, and by breaking them</h3>
-    <p>I test cloud platforms at heavy load, take parts away to prove that traffic fails over, and compare each run with the last.</p>
-  <svg class="wide" viewBox="-1 10 1002 270" role="img" aria-label="Load generators send traffic through routing to region A and region B. When region A is taken away, traffic moves to region B. Monitoring from both feeds a comparison of each run.">
-    <g class="box "><rect x="0" y="110" width="170" height="74" rx="6"/><text class="t" x="85" y="143.5">Load generation</text><text class="s" x="85" y="162.5">simulated traffic</text></g>
-    <g class="box "><rect x="240" y="110" width="170" height="74" rx="6"/><text class="t" x="325" y="143.5">Traffic routing</text><text class="s" x="325" y="162.5">picks a healthy region</text></g>
-    <g class="box hot"><rect x="500" y="30" width="210" height="74" rx="6"/><text class="t" x="605" y="63.5">Region A</text><text class="s" x="605" y="82.5">taken away on purpose</text></g>
-    <g class="box dark"><rect x="500" y="190" width="210" height="74" rx="6"/><text class="t" x="605" y="223.5">Region B</text><text class="s" x="605" y="242.5">takes over the load</text></g>
-    <g class="box "><rect x="800" y="110" width="200" height="74" rx="6"/><text class="t" x="900" y="143.5">Diagnostics</text><text class="s" x="900" y="162.5">compare run with run</text></g>
-    <path class="wire " d="M170 147 H232" marker-end="url(#tip)"/>
-    <path class="wire hot" d="M410 135 C450 130 450 67 492 67" marker-end="url(#tip-hot)"/>
-    <path class="wire " d="M410 159 C450 164 450 227 492 227" marker-end="url(#tip)"/>
-    <text class="lab hot" x="436" y="70">fails</text>
-    <text class="lab " x="436" y="240">moves</text>
-    <path class="wire " d="M710 67 C755 67 755 135 792 137" marker-end="url(#tip)"/>
-    <path class="wire " d="M710 227 C755 227 755 159 792 157" marker-end="url(#tip)"/>
-    <text class="lab " x="778" y="84">metrics</text>
-    <text class="lab " x="778" y="226">metrics</text>
-  </svg>
-  <svg class="tall" viewBox="0 0 350 404" role="img" aria-label="Load generators send traffic through routing to region A and region B. When region A is taken away, traffic moves to region B. Monitoring from both feeds a comparison of each run.">
-    <g class="box "><rect x="50" y="10" width="250" height="56" rx="6"/><text class="t" x="175" y="34.5">Load generation</text><text class="s" x="175" y="53.5">simulated traffic</text></g>
-    <path class="wire " d="M175 66 V93" marker-end="url(#tip)"/>
-    <g class="box "><rect x="50" y="100" width="250" height="56" rx="6"/><text class="t" x="175" y="124.5">Traffic routing</text><text class="s" x="175" y="143.5">picks a healthy region</text></g>
-    <path class="wire hot" d="M110 156 V205" marker-end="url(#tip-hot)"/>
-    <path class="wire " d="M240 156 V205" marker-end="url(#tip)"/>
-    <text class="lab hot" x="84" y="186">fails</text>
-    <text class="lab " x="272" y="186">moves</text>
-    <g class="box hot"><rect x="4" y="212" width="165" height="74" rx="6"/><text class="t" x="86.5" y="237">Region A</text><text class="s" x="86.5" y="256">taken away</text><text class="s" x="86.5" y="273">on purpose</text></g>
-    <g class="box dark"><rect x="181" y="212" width="165" height="74" rx="6"/><text class="t" x="263.5" y="237">Region B</text><text class="s" x="263.5" y="256">takes over</text><text class="s" x="263.5" y="273">the load</text></g>
-    <path class="wire " d="M86 286 V333" marker-end="url(#tip)"/>
-    <path class="wire " d="M264 286 V333" marker-end="url(#tip)"/>
-    <text class="lab " x="175" y="316">metrics</text>
-    <g class="box "><rect x="50" y="340" width="250" height="56" rx="6"/><text class="t" x="175" y="364.5">Diagnostics</text><text class="s" x="175" y="383.5">compare run with run</text></g>
-  </svg>
-  </figure>
-
-  <figure class="dia">
-    <h3>Modernizing a platform changes what has to be tested</h3>
-    <p>I led quality for Project Phoenix, the move of eFax Harmony from legacy point-to-point transmission to distributed microservices.</p>
-    <div class="pair">
-      <figure>
-  <svg class="" viewBox="0 0 460 300" role="img" aria-label="Before: every sender is wired directly to every receiver.">
-    <path class="wire thin" d="M110 50 L350 50"/>
-    <path class="wire thin" d="M110 50 L350 120"/>
-    <path class="wire thin" d="M110 50 L350 190"/>
-    <path class="wire thin" d="M110 50 L350 260"/>
-    <path class="wire thin" d="M110 120 L350 50"/>
-    <path class="wire thin" d="M110 120 L350 120"/>
-    <path class="wire thin" d="M110 120 L350 190"/>
-    <path class="wire thin" d="M110 120 L350 260"/>
-    <path class="wire thin" d="M110 190 L350 50"/>
-    <path class="wire thin" d="M110 190 L350 120"/>
-    <path class="wire thin" d="M110 190 L350 190"/>
-    <path class="wire thin" d="M110 190 L350 260"/>
-    <path class="wire thin" d="M110 260 L350 50"/>
-    <path class="wire thin" d="M110 260 L350 120"/>
-    <path class="wire thin" d="M110 260 L350 190"/>
-    <path class="wire thin" d="M110 260 L350 260"/>
-    <g class="box "><rect x="10" y="30" width="100" height="40" rx="6"/><text class="t" x="60" y="55">Sender</text></g>
-    <g class="box "><rect x="350" y="30" width="100" height="40" rx="6"/><text class="t" x="400" y="55">Receiver</text></g>
-    <g class="box "><rect x="10" y="100" width="100" height="40" rx="6"/><text class="t" x="60" y="125">Sender</text></g>
-    <g class="box "><rect x="350" y="100" width="100" height="40" rx="6"/><text class="t" x="400" y="125">Receiver</text></g>
-    <g class="box "><rect x="10" y="170" width="100" height="40" rx="6"/><text class="t" x="60" y="195">Sender</text></g>
-    <g class="box "><rect x="350" y="170" width="100" height="40" rx="6"/><text class="t" x="400" y="195">Receiver</text></g>
-    <g class="box "><rect x="10" y="240" width="100" height="40" rx="6"/><text class="t" x="60" y="265">Sender</text></g>
-    <g class="box "><rect x="350" y="240" width="100" height="40" rx="6"/><text class="t" x="400" y="265">Receiver</text></g>
-  </svg>
-        <figcaption><b>Before: point-to-point.</b> Each connection is its own path, so each one has to be tested by itself.</figcaption>
-      </figure>
-      <figure>
-  <svg class="" viewBox="0 0 462 300" role="img" aria-label="After: senders and receivers talk to a platform made of an API, a message queue and independent services.">
-    <path class="wire thin" d="M92 50 C115 50 112 155 133 155" marker-end="url(#tip)"/>
-    <path class="wire thin" d="M326 155 C350 155 345 50 367 50" marker-end="url(#tip)"/>
-    <path class="wire thin" d="M92 120 C115 120 112 155 133 155" marker-end="url(#tip)"/>
-    <path class="wire thin" d="M326 155 C350 155 345 120 367 120" marker-end="url(#tip)"/>
-    <path class="wire thin" d="M92 190 C115 190 112 155 133 155" marker-end="url(#tip)"/>
-    <path class="wire thin" d="M326 155 C350 155 345 190 367 190" marker-end="url(#tip)"/>
-    <path class="wire thin" d="M92 260 C115 260 112 155 133 155" marker-end="url(#tip)"/>
-    <path class="wire thin" d="M326 155 C350 155 345 260 367 260" marker-end="url(#tip)"/>
-    <g class="box "><rect x="4" y="30" width="88" height="40" rx="6"/><text class="t" x="48" y="55">Sender</text></g>
-    <g class="box "><rect x="370" y="30" width="88" height="40" rx="6"/><text class="t" x="414" y="55">Receiver</text></g>
-    <g class="box "><rect x="4" y="100" width="88" height="40" rx="6"/><text class="t" x="48" y="125">Sender</text></g>
-    <g class="box "><rect x="370" y="100" width="88" height="40" rx="6"/><text class="t" x="414" y="125">Receiver</text></g>
-    <g class="box "><rect x="4" y="170" width="88" height="40" rx="6"/><text class="t" x="48" y="195">Sender</text></g>
-    <g class="box "><rect x="370" y="170" width="88" height="40" rx="6"/><text class="t" x="414" y="195">Receiver</text></g>
-    <g class="box "><rect x="4" y="240" width="88" height="40" rx="6"/><text class="t" x="48" y="265">Sender</text></g>
-    <g class="box "><rect x="370" y="240" width="88" height="40" rx="6"/><text class="t" x="414" y="265">Receiver</text></g>
-    <rect class="zone" x="140" y="16" width="186" height="278" rx="8"/>
-    <g class="box "><rect x="158" y="34" width="150" height="40" rx="6"/><text class="t" x="233" y="59">API</text></g>
-    <g class="box hot"><rect x="158" y="134" width="150" height="42" rx="6"/><text class="t" x="233" y="160">Message queue</text></g>
-    <g class="box "><rect x="158" y="236" width="70" height="40" rx="6"/><text class="t" x="193" y="261">Service</text></g>
-    <g class="box "><rect x="238" y="236" width="70" height="40" rx="6"/><text class="t" x="273" y="261">Service</text></g>
-    <path class="wire " d="M233 74 V127" marker-end="url(#tip)"/>
-    <path class="wire " d="M210 176 L196 229" marker-end="url(#tip)"/>
-    <path class="wire " d="M256 176 L270 229" marker-end="url(#tip)"/>
-  </svg>
-        <figcaption><b>After: microservices.</b> Services can be tested separately. The new questions are how they talk to each other, and what happens when one fails.</figcaption>
-      </figure>
-    </div>
-  </figure>
 </div></section>
 
-<section class="band" id="work"><div class="in">
+<section class="band" id="load"><div class="in">
+  <h2>Load testing that covers the whole infrastructure</h2>
+  <p class="lead">A fast response from the front door proves very little. I push the full system, watch every layer behind it, and compare each run with the last to see what changed.</p>
+  <figure class="dia">
+  <svg class="wide" viewBox="-1 0 1022 446" role="img" aria-label="Load generation sends traffic through routing into region A: auto-scaling services, SQS and SNS messaging, auto-scaling workers, then S3, DynamoDB and PostgreSQL. If region A is taken away, traffic fails over to region B. Every layer reports to monitoring and diagnostics.">
+    <rect class="zone" x="330" y="10" width="690" height="252" rx="8"/>
+    <text class="lab " x="372" y="34">Region A</text>
+    <g class="box "><rect x="0" y="104" width="130" height="68" rx="6"/><text class="t" x="65" y="134.5">Load</text><text class="s" x="65" y="153.5">simulated traffic</text></g>
+    <g class="box "><rect x="172" y="104" width="130" height="68" rx="6"/><text class="t" x="237" y="134.5">Routing</text><text class="s" x="237" y="153.5">healthy targets</text></g>
+    <g class="box hot"><rect x="346" y="104" width="130" height="68" rx="6"/><text class="t" x="411" y="134.5">Services</text><text class="s" x="411" y="153.5">auto scaling</text></g>
+    <g class="box "><rect x="526" y="58" width="110" height="52" rx="6"/><text class="t" x="581" y="89">SQS</text></g>
+    <g class="box "><rect x="526" y="166" width="110" height="52" rx="6"/><text class="t" x="581" y="197">SNS</text></g>
+    <g class="box hot"><rect x="686" y="104" width="120" height="68" rx="6"/><text class="t" x="746" y="134.5">Workers</text><text class="s" x="746" y="153.5">auto scaling</text></g>
+    <g class="box "><rect x="866" y="44" width="138" height="52" rx="6"/><text class="t" x="935" y="75">S3</text></g>
+    <g class="box "><rect x="866" y="112" width="138" height="52" rx="6"/><text class="t" x="935" y="143">DynamoDB</text></g>
+    <g class="box "><rect x="866" y="180" width="138" height="52" rx="6"/><text class="t" x="935" y="211">PostgreSQL</text></g>
+    <path class="wire " d="M130 138 H164" marker-end="url(#tip)"/>
+    <path class="wire " d="M302 138 H338" marker-end="url(#tip)"/>
+    <path class="wire " d="M476 130 C502 130 495 84 518 84" marker-end="url(#tip)"/>
+    <path class="wire " d="M476 146 C502 146 495 192 518 192" marker-end="url(#tip)"/>
+    <path class="wire " d="M636 84 C662 84 655 130 678 130" marker-end="url(#tip)"/>
+    <path class="wire " d="M636 192 C662 192 655 146 678 146" marker-end="url(#tip)"/>
+    <path class="wire " d="M806 128 C838 128 830 70 858 70" marker-end="url(#tip)"/>
+    <path class="wire " d="M806 138 H858" marker-end="url(#tip)"/>
+    <path class="wire " d="M806 148 C838 148 830 206 858 206" marker-end="url(#tip)"/>
+    <path class="wire hot" d="M237 172 V312 H322" marker-end="url(#tip-hot)"/>
+    <text class="lab hot" x="272" y="302">failover</text>
+    <g class="box dark"><rect x="330" y="284" width="690" height="56" rx="6"/><text class="t" x="675" y="308.5">Region B</text><text class="s" x="675" y="327.5">takes over when region A is taken away on purpose</text></g>
+    <path class="wire " d="M675 340 V374" marker-end="url(#tip)"/>
+    <text class="lab " x="752" y="362">metrics, every layer</text>
+    <g class="box "><rect x="0" y="382" width="1020" height="60" rx="6"/><text class="t" x="510" y="408.5">Monitoring and diagnostics</text><text class="s" x="510" y="427.5">CloudWatch, AppDynamics and DataDog, with each run compared to the last</text></g>
+  </svg>
+  <svg class="tall" viewBox="0 0 356 764" role="img" aria-label="Load generation sends traffic through routing into region A: auto-scaling services, SQS and SNS messaging, auto-scaling workers, then S3, DynamoDB and PostgreSQL. If region A is taken away, traffic fails over to region B. Every layer reports to monitoring and diagnostics.">
+    <g class="box "><rect x="40" y="8" width="250" height="54" rx="6"/><text class="t" x="165" y="31.5">Load</text><text class="s" x="165" y="50.5">simulated traffic</text></g>
+    <path class="wire " d="M165 62 V81" marker-end="url(#tip)"/>
+    <g class="box "><rect x="40" y="88" width="250" height="54" rx="6"/><text class="t" x="165" y="111.5">Routing</text><text class="s" x="165" y="130.5">healthy targets</text></g>
+    <path class="wire " d="M165 142 V187" marker-end="url(#tip)"/>
+    <rect class="zone" x="10" y="160" width="310" height="392" rx="8"/>
+    <text class="lab " x="52" y="181">Region A</text>
+    <g class="box hot"><rect x="40" y="194" width="250" height="54" rx="6"/><text class="t" x="165" y="217.5">Services</text><text class="s" x="165" y="236.5">auto scaling</text></g>
+    <path class="wire " d="M100 248 V271" marker-end="url(#tip)"/>
+    <path class="wire " d="M230 248 V271" marker-end="url(#tip)"/>
+    <g class="box "><rect x="40" y="278" width="118" height="44" rx="6"/><text class="t" x="99" y="305">SQS</text></g>
+    <g class="box "><rect x="172" y="278" width="118" height="44" rx="6"/><text class="t" x="231" y="305">SNS</text></g>
+    <path class="wire " d="M100 322 V345" marker-end="url(#tip)"/>
+    <path class="wire " d="M230 322 V345" marker-end="url(#tip)"/>
+    <g class="box hot"><rect x="40" y="352" width="250" height="54" rx="6"/><text class="t" x="165" y="375.5">Workers</text><text class="s" x="165" y="394.5">auto scaling</text></g>
+    <path class="wire " d="M100 406 V429" marker-end="url(#tip)"/>
+    <path class="wire " d="M230 406 V429" marker-end="url(#tip)"/>
+    <path class="wire " d="M165 406 V487" marker-end="url(#tip)"/>
+    <g class="box "><rect x="40" y="436" width="118" height="44" rx="6"/><text class="t" x="99" y="463">S3</text></g>
+    <g class="box "><rect x="172" y="436" width="118" height="44" rx="6"/><text class="t" x="231" y="463">DynamoDB</text></g>
+    <g class="box "><rect x="40" y="494" width="250" height="44" rx="6"/><text class="t" x="165" y="521">PostgreSQL</text></g>
+    <path class="wire hot" d="M290 115 H344 V607 H328" marker-end="url(#tip-hot)"/>
+    <text class="lab hot" x="322" y="107">failover</text>
+    <g class="box dark"><rect x="10" y="576" width="310" height="62" rx="6"/><text class="t" x="165" y="603.5">Region B</text><text class="s" x="165" y="622.5">takes over if region A is lost</text></g>
+    <path class="wire " d="M165 638 V673" marker-end="url(#tip)"/>
+    <text class="lab " x="200" y="660">metrics</text>
+    <g class="box "><rect x="10" y="680" width="310" height="78" rx="6"/><text class="t" x="165" y="707">Monitoring and diagnostics</text><text class="s" x="165" y="726">CloudWatch, AppDynamics, DataDog</text><text class="s" x="165" y="743">each run compared to the last</text></g>
+  </svg>
+  </figure>
+  <h3 class="sub">What I check at each layer</h3>
+  <dl class="std">
+    <div><dt>Traffic and routing</dt><dd>Response times and error rates as load climbs, and whether traffic goes only to healthy targets.</dd></div>
+    <div><dt>Compute: EC2, ECS, EKS</dt><dd>CPU, memory, restarts and how many requests each instance or container can really take.</dd></div>
+    <div><dt>Scaling policies</dt><dd>Whether scaling starts early enough, adds enough capacity, and scales back in without dropping work.</dd></div>
+    <div><dt>SQS queues</dt><dd>Queue depth, age of the oldest message, retries, and what lands in the dead-letter queue.</dd></div>
+    <div><dt>SNS notifications</dt><dd>Delivery to every subscriber, failed deliveries, and delay under a burst.</dd></div>
+    <div><dt>S3 storage</dt><dd>Upload and download times, error rates and request throttling with many files at once.</dd></div>
+    <div><dt>DynamoDB</dt><dd>Throttled reads and writes, hot partitions, and whether capacity keeps up.</dd></div>
+    <div><dt>PostgreSQL</dt><dd>Connection limits, slow queries, locks, replication lag, and data that still matches after the run.</dd></div>
+    <div><dt>Failover and recovery</dt><dd>How long it takes to move to another region, and whether anything is lost on the way.</dd></div>
+  </dl>
+</div></section>
+
+<section class="band warm" id="work"><div class="in">
   <h2>Things I have built and led</h2>
   <ul class="work">
-    <li><h3>AI agent skills for end-to-end QA</h3><p>Reusable skills and steering files that let agents write automation scripts, create test cases, review work and analyze defects. Test-case synthesis and failure triage use GenAI, Gemini and Kiro. Global teams now follow the same process.</p><b>75–90% lower maintenance effort</b></li>
+    <li><h3>AI agent skills for end-to-end QA</h3><p>Reusable skills and steering files (written rules for AI agents) that let agents write automation scripts, create test cases, review work and analyze defects. Test-case synthesis and failure triage use GenAI, Gemini and Kiro. Global teams now follow the same process.</p><b>75–90% lower maintenance effort</b></li>
     <li><h3>Load test analysis and diagnostics</h3><p>In-house analysis tools, including a central Load Test and Diagnostics UI that compares results across days, so a team can see quickly what changed between runs.</p><b>About 80% less time and effort</b></li>
-    <li><h3>Validation for the U.S. Department of Veterans Affairs</h3><p>Automated validation pipelines in AWS GovCloud under FedRAMP High controls, supporting the Authority to Operate for eCFax.</p><b>171 medical centers and 1,112 clinics covered</b></li>
+    <li><h3>Validation for the U.S. Department of Veterans Affairs</h3><p>Automated validation pipelines in AWS GovCloud under FedRAMP High controls, supporting the Authority to Operate (formal security approval) for a cloud document platform.</p><b>171 medical centers and 1,112 clinics covered</b></li>
     <li><h3>Issue diagnosis across environments</h3><p>Agents run my skills in each environment to find and report problems. A custom cloud infrastructure monitoring tool, also built in-house, sits alongside them.</p><b>One approach for every environment</b></li>
+    <li><h3>Move to microservices</h3><p>Led quality while a legacy platform was rebuilt as distributed microservices, testing each service alone, how they work together, and what happens when one fails.</p><b>Legacy platform modernized</b></li>
     <li><h3>In-house API testing tools</h3><p>Custom tools for testing APIs that replaced Postman for our teams.</p><b>License cost saved</b></li>
-    <li><h3>Healthcare interoperability and e-signature</h3><p>Test strategy for eFax Conductor, which handles the FHIR and HL7 healthcare data standards, and for jSign, an e-signature service that runs at high concurrency.</p><b>Test strategy owner</b></li>
+    <li><h3>Healthcare interoperability and e-signature</h3><p>Test strategy for a platform that lets healthcare systems exchange data using the FHIR and HL7 standards, and for an e-signature service with many people signing at once.</p><b>Test strategy owner</b></li>
   </ul>
 </div></section>
 
@@ -328,7 +304,7 @@
         <tr><td>Senior Quality Assurance Specialist</td><td>Jan 2020 – Oct 2022</td></tr>
       </table>
       <ul class="dots">
-        <li>Quality strategy, release governance and global QA operations for eFax, eCFax, eFax Conductor, eFax Harmony and jSign, which process hundreds of millions of secure transactions each month.</li>
+        <li>Quality strategy, release governance and global QA operations for cloud platforms that exchange secure documents, healthcare data and e-signatures, with hundreds of millions of transactions each month. Products include eFax, eFax Conductor and jSign.</li>
         <li>Lead and mentor QA and automation engineers in the US, Mexico and India, and report on quality to leadership.</li>
         <li>Advise engineering leaders on quality strategy, test architecture and AI adoption, and run internal AI upskilling sessions.</li>
         <li>Led testing of AWS cloud-native applications for multi-region resilience, failover and disaster recovery.</li>
@@ -343,7 +319,7 @@
         <tr><td>System Engineer</td><td>Jul 2011 – Mar 2016</td></tr>
       </table>
       <ul class="dots">
-        <li>Served as Performance Lead, APM Specialist, Automation Lead and QA Lead, with teams in the US, Mexico and India.</li>
+        <li>Served as Performance Lead, application monitoring (APM) Specialist, Automation Lead and QA Lead, with teams in the US, Mexico and India.</li>
         <li>Built automation suites in Java, Python, Robot Framework and Selenium. Led the team that produced 200 test scripts for one Sony Pictures project.</li>
         <li>Led performance engineering with JMeter and LoadRunner, and rollouts of the monitoring tools AppDynamics and DataDog.</li>
         <li>Built performance labs and network simulations for users in different parts of the world.</li>
@@ -387,7 +363,7 @@
     <div><h3>AI</h3><p>Agentic AI, MCP, AI skills and steering files, prompt engineering, Gemini, Kiro, NotebookLM, AI-driven test synthesis, automated failure triage</p></div>
     <div><h3>Leadership</h3><p>Release and program management, global team building, mentoring, risk and capacity planning, stakeholder alignment, quality reporting</p></div>
     <div><h3>Testing</h3><p>Java, Python, Selenium, Cucumber, Robot Framework, Playwright (working knowledge), REST and GraphQL APIs, JMeter</p></div>
-    <div><h3>Cloud and delivery</h3><p>AWS (EC2, ECS, EKS, GovCloud, SQS, SNS, CloudWatch), Jenkins, GitHub, failover and disaster recovery, AppDynamics, DataDog</p></div>
+    <div><h3>Cloud and delivery</h3><p>AWS (EC2, ECS, EKS, GovCloud, SQS, SNS, S3, DynamoDB, CloudWatch), PostgreSQL, Jenkins, GitHub, failover and disaster recovery, AppDynamics, DataDog</p></div>
   </div>
 </div></section>
 

@@ -106,11 +106,8 @@ svg text{font-family:inherit;text-anchor:middle;fill:var(--ink)}
 .lab.hot{fill:var(--hot)}
 .wire,.brace{fill:none;stroke:var(--ink);stroke-width:1.6}
 .wire.hot{stroke:var(--hot);stroke-width:2.2}
-.wire.thin{stroke-width:1.1;opacity:.75}
 .zone{fill:none;stroke:var(--ink);stroke-width:1.4;stroke-dasharray:5 5}
-.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px;margin-top:24px}
-.pair figcaption{margin-top:14px}
-.pair b{color:var(--ink)}
+.sub{font-size:24px;margin-top:56px}
 
 /* work */
 .work{margin-top:44px;border-top:1px solid var(--line)}
@@ -119,6 +116,7 @@ svg text{font-family:inherit;text-anchor:middle;fill:var(--ink)}
 .work b{font-size:22px;line-height:1.2;font-weight:800;letter-spacing:-.015em;color:var(--hot)}
 .std{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 36px;margin-top:40px}
 .std dt{font-weight:800;font-size:20px}
+.sub+.std{margin-top:24px}
 .std dd{color:var(--soft);font-size:16px}
 
 /* career */
@@ -170,7 +168,9 @@ svg text{font-family:inherit;text-anchor:middle;fill:var(--ink)}
 .foot .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;color:var(--soft)}
 
 @media(max-width:820px){
-  .std,.shots,.quotes,.creds,.jobs,.pair,.end .in{grid-template-columns:minmax(0,1fr)}
+  .dia .wide{display:none}
+  .dia .tall{display:block;max-width:380px;margin-inline:auto}
+  .std,.shots,.quotes,.creds,.jobs,.end .in{grid-template-columns:minmax(0,1fr)}
   .figs,.skills,.facts{grid-template-columns:repeat(2,minmax(0,1fr))}
   .work li{grid-template-columns:minmax(0,1fr);gap:8px}
   .gantt li{grid-template-columns:minmax(0,1fr);gap:6px;padding:10px 0}
@@ -182,8 +182,6 @@ svg text{font-family:inherit;text-anchor:middle;fill:var(--ink)}
   .life{gap:16px}
 }
 @media(max-width:640px){
-  .dia .wide{display:none}
-  .dia .tall{display:block;max-width:380px;margin-inline:auto}
 
   .bar nav{margin-inline:-11px}
   .hero .in{grid-template-columns:minmax(0,1fr);gap:44px;padding-top:56px;padding-bottom:230px}
