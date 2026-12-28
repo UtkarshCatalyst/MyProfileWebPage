@@ -153,6 +153,23 @@ svg text{font-family:inherit;text-anchor:middle;fill:var(--ink)}
 .skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:64px;padding-top:32px;border-top:3px solid var(--ink)}
 .skills p{color:var(--soft);margin-top:8px;font-size:16px}
 
+.ico{width:20px;height:20px;fill:currentColor;flex:none}
+.btn .ico{margin-right:9px}
+.src{display:flex;align-items:center;gap:8px;margin-top:12px;color:light-dark(#0a66c2,#8cc4ff);font-weight:600;width:max-content}
+.cert{display:grid;grid-template-columns:92px minmax(0,1fr);gap:18px;align-items:center}
+.cert img,.cap{width:92px;height:auto}
+.cert img[src*="logo"]{padding:12px;background:#fff;border:1px solid var(--line);border-radius:8px}
+.cap{fill:var(--hot);padding:12px}
+.repos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
+.repos a{display:flex;flex-direction:column;height:100%;padding:28px;background:var(--deep);color:#f4fbfa;text-decoration:none;border-radius:8px}
+.repos .ico{width:34px;height:34px;margin-bottom:20px}
+.repos p{margin:10px 0 18px;color:#b9d6d8;font-size:16px}
+.repos small{font-size:14px;color:#ffc98f;margin-top:auto}
+.repos span{margin-top:14px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.repos a:hover{background:var(--sea)}
+.soc{display:flex;gap:22px}
+.soc a{display:flex;align-items:center;gap:8px}
+
 /* person */
 .life{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:44px}
 .life svg{width:100%;height:auto;border-radius:8px}
@@ -170,7 +187,7 @@ svg text{font-family:inherit;text-anchor:middle;fill:var(--ink)}
 @media(max-width:820px){
   .dia .wide{display:none}
   .dia .tall{display:block;max-width:380px;margin-inline:auto}
-  .std,.shots,.quotes,.creds,.jobs,.end .in{grid-template-columns:minmax(0,1fr)}
+  .std,.repos,.shots,.quotes,.creds,.jobs,.end .in{grid-template-columns:minmax(0,1fr)}
   .figs,.skills,.facts{grid-template-columns:repeat(2,minmax(0,1fr))}
   .work li{grid-template-columns:minmax(0,1fr);gap:8px}
   .gantt li{grid-template-columns:minmax(0,1fr);gap:6px;padding:10px 0}

@@ -20,12 +20,14 @@
 <svg width="0" height="0" class="defs" aria-hidden="true"><defs>
   <marker id="tip" viewBox="0 0 8 8" refX="1" refY="4" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 8 4 0 8z" fill="var(--ink)"/></marker>
   <marker id="tip-hot" viewBox="0 0 8 8" refX="1" refY="4" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 8 4 0 8z" fill="var(--hot)"/></marker>
+  <symbol id="linkedin" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+  <symbol id="github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
 </defs></svg>
 
 <header class="bar"><div class="in">
   <b>Utkarsh Choudhary</b>
   <nav aria-label="Sections">
-    <a href="#strengths">Strengths</a><a href="#approach">How I work</a><a href="#load">Load testing</a><a href="#work">Work</a><a href="#career">Career</a><a href="#recognition">Recognition</a><a href="#person">Beyond work</a><a href="#contact">Contact</a>
+    <a href="#strengths">Strengths</a><a href="#approach">How I work</a><a href="#load">Load testing</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="#career">Career</a><a href="#recognition">Recognition</a><a href="#person">Beyond work</a><a href="#contact">Contact</a>
   </nav>
 </div></header>
 
@@ -39,7 +41,8 @@
       <p class="say">For more than 15 years I have run quality, projects and releases for enterprise systems. Today I lead global teams on cloud platforms that carry hundreds of millions of secure transactions a month, mentor engineers in AI, and turn new ideas into tools people use.</p>
       <div class="go">
         <a class="btn main" href="Utkarsh_Choudhary_Resume.pdf">Resume (PDF)</a>
-        <a class="btn" href="https://www.linkedin.com/in/uc-ai-qa">LinkedIn</a>
+        <a class="btn" href="https://www.linkedin.com/in/uc-ai-qa"><svg class="ico" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+        <a class="btn" href="https://github.com/UtkarshCatalyst"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
         <a class="btn" href="#work">See my work</a>
       </div>
     </div>
@@ -261,7 +264,6 @@
   <ul class="work">
     <li><h3>Global teams, culture and training</h3><p>Lead and mentor QA and automation engineers across three countries. I build a work culture where people share what they know, backed by training resources, AI upskilling sessions and a common way of working.</p><b>One team across the US, Mexico and India</b></li>
     <li><h3>AI agent skills for end-to-end QA</h3><p>Reusable skills and steering files (written rules for AI agents) that let agents write automation scripts, create test cases, review work and analyze defects. Test-case synthesis and failure triage use GenAI, Gemini and Kiro. Global teams now follow the same process.</p><b>75–90% lower maintenance effort</b></li>
-    <li><h3>LLM Scoring Lab</h3><p>A small personal project that scores AI answers on a laptop, using free local models and made-up data. Code checks the key fact, a second model judges each answer against a rubric, and a quality gate tells a real drop in quality from random noise. The judge is tested on known answers first.</p><b><a href="https://github.com/UtkarshCatalyst/llm-scoring-lab">See the code on GitHub</a></b></li>
     <li><h3>Load test analysis and diagnostics</h3><p>In-house analysis tools, including a central Load Test and Diagnostics UI that compares results across days, so a team can see quickly what changed between runs.</p><b>About 80% less time and effort</b></li>
     <li><h3>Monitoring and troubleshooting high-traffic cloud systems</h3><p>Watch cloud infrastructure under heavy traffic, trace slowdowns and failures to their cause across services, queues and databases, and work with engineering teams to fix them.</p><b>Hundreds of millions of transactions a month</b></li>
     <li><h3>Application performance monitoring and automation</h3><p>Led application performance monitoring (APM) rollouts with AppDynamics and DataDog, and trained developers and monitoring teams on AppDynamics. Built end-to-end automation suites in Java, Python, Selenium, Robot Framework and Cucumber.</p><b>AppDynamics administrator and automation lead</b></li>
@@ -271,6 +273,17 @@
     <li><h3>In-house API testing tools</h3><p>Custom API testing tools, designed and built in-house around how our teams work, in place of a paid product.</p><b>License cost saved</b></li>
     <li><h3>Healthcare interoperability and e-signature</h3><p>Test strategy for a platform that lets healthcare systems exchange data using the FHIR and HL7 standards, and for an e-signature service with many people signing at once.</p><b>Test strategy owner</b></li>
   </ul>
+</div></section>
+
+<section class="band" id="projects"><div class="in">
+  <h2>My projects on GitHub</h2>
+  <p class="lead">Personal projects, built with AI tools, where anyone can read the code and see how I approach testing AI and apps.</p>
+  <ul class="repos">
+    <li><a href="https://github.com/UtkarshCatalyst/llm-scoring-lab"><svg class="ico" aria-hidden="true"><use href="#github"/></svg><h3>LLM Scoring Lab</h3><p>Scores AI answers on a laptop with free local models and made-up data. A second model judges each answer, and a quality gate tells a real drop from random noise. The judge is tested on known answers first.</p><small>Python, Ollama</small><span>View the code</span></a></li>
+    <li><a href="https://github.com/UtkarshCatalyst/photo-journal-ai-tests"><svg class="ico" aria-hidden="true"><use href="#github"/></svg><h3>Photo Journal AI Tests</h3><p>A small photo journal app with three AI features, and the tests around them: checks on each part, full user flows, and scoring of the text and pictures the AI makes. A gate stops an update that makes results worse.</p><small>Node.js, Mocha, Puppeteer</small><span>View the code</span></a></li>
+    <li><a href="https://github.com/UtkarshCatalyst/streaming-device-test-demo"><svg class="ico" aria-hidden="true"><use href="#github"/></svg><h3>Streaming Device Test Demo</h3><p>One shared test plan run on iOS, Android and a TV-style web app. A reviewer compares the plan with what each device did, and nothing moves forward unless all three pass.</p><small>XCUITest, Espresso, Jest, Puppeteer</small><span>View the code</span></a></li>
+  </ul>
+  <div class="go"><a class="btn" href="https://github.com/UtkarshCatalyst"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>See my GitHub page</a></div>
 </div></section>
 
 <section class="band sea"><div class="in">
@@ -341,8 +354,8 @@
   </div>
 
   <div class="quotes">
-    <blockquote><p>“Beyond his technical mastery, Utkarsh is a natural mentor and leader who builds high-performing QE teams.”</p><footer><b>Paul Saivetz</b>Managed Utkarsh directly. LinkedIn recommendation, August 2026</footer></blockquote>
-    <blockquote><p>“Utkarsh is a strategic leader who effectively bridges the gap between development teams and business goals.”</p><footer><b>Kunwar Kundan</b>Worked with Utkarsh on a different team. LinkedIn recommendation, August 2026</footer></blockquote>
+    <blockquote><p>“Beyond his technical mastery, Utkarsh is a natural mentor and leader who builds high-performing QE teams.”</p><footer><b>Paul Saivetz</b>Managed Utkarsh directly. August 2026<a class="src" href="https://www.linkedin.com/in/uc-ai-qa/details/recommendations/"><svg class="ico" aria-hidden="true"><use href="#linkedin"/></svg>Read it on LinkedIn</a></footer></blockquote>
+    <blockquote><p>“Utkarsh is a strategic leader who effectively bridges the gap between development teams and business goals.”</p><footer><b>Kunwar Kundan</b>Worked with Utkarsh on a different team. August 2026<a class="src" href="https://www.linkedin.com/in/uc-ai-qa/details/recommendations/"><svg class="ico" aria-hidden="true"><use href="#linkedin"/></svg>Read it on LinkedIn</a></footer></blockquote>
   </div>
 </div></section>
 
@@ -350,16 +363,16 @@
   <h2>Credentials and skills</h2>
   <div class="creds">
     <div><h3>Certifications</h3><ul>
-      <li>Google Cloud Generative AI Leader<small>Issued 2026, valid to 2029</small></li>
-      <li><a href="https://www.credly.com/badges/2ac1a421-a615-403d-98df-cf76c2e28350">AWS Certified Cloud Practitioner</a><small>Issued 2024, valid to 2027</small></li>
+      <li class="cert"><img src="assets/logo-google.jpg" width="200" height="200" alt="Google logo" loading="lazy"><div><a href="https://www.credly.com/badges/a606209c-2c07-4b83-9f7a-c9310b5698c1">Google Cloud Generative AI Leader</a><small>Issued 2026, valid to 2029</small></div></li>
+      <li class="cert"><img src="assets/badge-aws-cloud-practitioner.png" width="340" height="340" alt="AWS Certified Cloud Practitioner badge" loading="lazy"><div><a href="https://www.credly.com/badges/2ac1a421-a615-403d-98df-cf76c2e28350">AWS Certified Cloud Practitioner</a><small>Issued 2024, valid to 2027</small></div></li>
     </ul></div>
     <div><h3>Google Cloud skill badges</h3><ul>
-      <li>Prompt Engineering Guide<small>January 2026</small></li>
-      <li>Introduction to Large Language Models<small>December 2025</small></li>
-      <li>Introduction to Generative AI<small>December 2025</small></li>
+      <li class="cert"><img src="assets/badge-google-prompt-engineering.png" width="240" height="218" alt="" loading="lazy"><div>Prompt Engineering Guide<small>January 2026</small></div></li>
+      <li class="cert"><img src="assets/badge-google-large-language-models.png" width="240" height="218" alt="" loading="lazy"><div>Introduction to Large Language Models<small>December 2025</small></div></li>
+      <li class="cert"><img src="assets/badge-google-generative-ai.png" width="240" height="218" alt="" loading="lazy"><div>Introduction to Generative AI<small>December 2025</small></div></li>
     </ul></div>
     <div><h3>Education</h3><ul>
-      <li>B.Tech, Computer Science Engineering<small>Sikkim Manipal Institute of Technology, 2007 – 2011</small></li>
+      <li class="cert"><svg class="cap" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 12 2 26l30 14 30-14z"/><path d="M14 36v12c10 8 26 8 36 0V36l-18 8z"/><path d="M57 29h4v17h-4z"/></svg><div>B.Tech, Computer Science Engineering<small>Sikkim Manipal Institute of Technology, 2007 – 2011</small></div></li>
       <li>Vice President, Computer Science student society</li>
     </ul></div>
   </div>
@@ -423,14 +436,15 @@
     <a class="mail" id="mail" href="mailto:utkarsh002823@gmail.com">utkarsh002823@gmail.com</a>
     <div class="go">
       <button class="btn main" id="copy" type="button">Copy email</button>
-      <a class="btn" href="https://www.linkedin.com/in/uc-ai-qa">LinkedIn</a>
+      <a class="btn" href="https://www.linkedin.com/in/uc-ai-qa"><svg class="ico" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+        <a class="btn" href="https://github.com/UtkarshCatalyst"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>GitHub</a>
       <a class="btn" href="Utkarsh_Choudhary_Resume.pdf">Resume (PDF)</a>
     </div>
   </div>
 </div></section>
 </main>
 
-<footer class="foot sea deep"><div class="in"><span>Utkarsh Choudhary, San Diego, California</span><a href="https://github.com/UtkarshCatalyst">GitHub</a></div></footer>
+<footer class="foot sea deep"><div class="in"><span>Utkarsh Choudhary, San Diego, California</span><span class="soc"><a href="https://www.linkedin.com/in/uc-ai-qa"><svg class="ico" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a><a href="https://github.com/UtkarshCatalyst"><svg class="ico" aria-hidden="true"><use href="#github"/></svg>GitHub</a></span></div></footer>
 
 <script>
 document.getElementById('copy').addEventListener('click', async e => {
